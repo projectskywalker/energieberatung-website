@@ -1,0 +1,8 @@
+# Rohdateien der dena-Expertenlogos und die Nutzungsbedingungen nicht veröffentlichen.
+# Auf der Website wird nur images/siegel-energieeffizienz-experte.jpg verwendet.
+images/Download-Expertenlogos/
+
+# Systemdateien
+desktop.ini
+Thumbs.db
+.DS_Store

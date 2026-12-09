@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" role="img" aria-label="Haus mit farbigem Energiewirbel">
+<defs>
+ <linearGradient id="house" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#069eb5"/><stop offset=".55" stop-color="#006b85"/><stop offset="1" stop-color="#004b63"/></linearGradient>
+ <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00a8cb"/><stop offset=".3" stop-color="#08c5b1"/><stop offset=".56" stop-color="#70d46b"/><stop offset=".77" stop-color="#ffe523"/><stop offset="1" stop-color="#ff6710"/></linearGradient>
+ <linearGradient id="spiral" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#03a7d5"/><stop offset=".28" stop-color="#00bdb2"/><stop offset=".5" stop-color="#80d75b"/><stop offset=".7" stop-color="#f8e621"/><stop offset=".88" stop-color="#ff9b10"/><stop offset="1" stop-color="#ff4d12"/></linearGradient>
+</defs>
+<!-- House silhouette -->
+<path fill="url(#house)" fill-rule="evenodd" d="M 115 367 L 600 65 L 780 177 L 780 128 L 862 128 L 862 229 L 1085 367 L 1085 455 L 1015 411 L 1015 715 L 945 744 L 945 369 L 600 145 L 255 369 L 255 744 L 185 715 L 185 411 L 115 455 Z"/>
+<!-- Energy tornado: separate broad elliptical ribbons -->
+<path fill="url(#spiral)" d="M 750 251 C 627 213 421 271 302 341 C 228 386 250 444 329 455 C 413 469 591 417 749 348 C 824 314 841 274 750 251 Z M 721 271 C 799 268 752 311 694 334 C 538 400 393 435 332 414 C 277 396 364 337 461 303 C 560 269 656 258 721 271 Z"/>
+<path fill="url(#spiral)" d="M 798 368 C 747 358 642 402 524 438 C 426 468 336 483 334 514 C 333 552 412 573 506 556 C 635 534 764 471 802 414 C 817 391 814 373 798 368 Z M 755 392 C 779 400 724 442 646 475 C 557 514 457 536 408 526 C 377 518 440 494 535 467 C 645 436 724 388 755 392 Z"/>
+<path fill="url(#spiral)" d="M 752 481 C 697 491 641 531 555 558 C 491 580 432 583 414 603 C 403 616 429 630 478 634 C 557 638 674 600 735 551 C 771 523 781 491 752 481 Z"/>
+<path fill="url(#spiral)" d="M 695 601 C 659 610 613 637 564 653 C 522 667 489 666 482 682 C 478 697 514 710 557 706 C 614 701 678 674 704 644 C 719 625 719 606 695 601 Z"/>
+<path fill="url(#spiral)" d="M 646 706 C 621 710 591 727 568 737 C 548 745 539 749 552 761 L 588 792 C 618 770 660 737 659 720 C 659 710 655 705 646 706 Z"/>
+<!-- Sweeping exterior orbit -->
+<path fill="url(#orbit)" d="M 176 521 C 64 557 9 622 45 684 C 86 754 242 783 445 770 C 604 761 772 718 906 658 C 1001 615 1066 557 1078 517 C 1173 570 1152 648 1057 720 C 950 801 763 850 557 869 C 337 891 153 858 65 789 C -29 715 -11 613 176 521 Z"/>
+<path fill="url(#orbit)" d="M 243 821 C 354 858 523 864 681 838 C 529 891 347 893 243 821 Z"/>
+</svg>
