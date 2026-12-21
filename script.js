@@ -400,7 +400,7 @@ window.addEventListener("hashchange",()=>{
         }
 
         const formData = new FormData(contactForm);
-        const recipient = contactForm.dataset.recipient || "kontakt@skywalker-energie.de";
+        const recipient = contactForm.dataset.recipient || "jerry@becker-energieberater.de";
         const status = contactForm.querySelector("[data-form-status]");
 
         const name = String(formData.get("name") || "").trim();

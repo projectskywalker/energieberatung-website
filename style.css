@@ -4,6 +4,43 @@
    ========================================================== */
 
 /* ==========================================================
+   SCHRIFTEN – Montserrat lokal eingebunden (kein Abruf bei Google)
+   Lizenz: SIL Open Font License 1.1, siehe fonts/OFL.txt
+   ========================================================== */
+
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("fonts/montserrat-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("fonts/montserrat-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url("fonts/montserrat-latin-800-normal.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+    src: url("fonts/montserrat-latin-900-normal.woff2") format("woff2");
+}
+
+/* ==========================================================
    DESIGN TOKENS
    ========================================================== */
 
